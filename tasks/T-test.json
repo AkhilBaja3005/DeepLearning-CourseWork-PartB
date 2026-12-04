@@ -1,13 +1,9 @@
 {
-  "claim": {
-    "expires": "2026-12-04T20:18:27.022Z",
-    "owner": "akhilkumarbaja",
-    "ts": "2026-12-04T16:18:27.022Z"
-  },
+  "claim": null,
   "created_by": "akhilkumarbaja",
   "deps": [],
-  "handoff": null,
+  "handoff": "T-test",
   "id": "T-test",
-  "status": "claimed",
+  "status": "done",
   "title": "Ledger smoke test"
 }
