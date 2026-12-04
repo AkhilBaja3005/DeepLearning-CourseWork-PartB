@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "agent-ledger": {
+      "type": "stdio",
+      "command": "agent-ledger",
+      "args": [
+        "mcp"
+      ],
+      "env": {}
+    }
+  }
+}
