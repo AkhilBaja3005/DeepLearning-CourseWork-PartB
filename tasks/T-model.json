@@ -1,0 +1,9 @@
+{
+  "claim": null,
+  "created_by": "akhilkumarbaja",
+  "deps": [],
+  "handoff": null,
+  "id": "T-model",
+  "status": "open",
+  "title": "CNN model definition (src/model.py)"
+}
