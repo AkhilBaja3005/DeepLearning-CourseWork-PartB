@@ -1,0 +1,12 @@
+{
+  "branch": "agent-ledger",
+  "created": "2026-12-04T15:30:19.626Z",
+  "id": "L-d7397d8f",
+  "remote": "https://github.com/AkhilBaja3005/DeepLearning-CourseWork-PartB.git",
+  "settings": {
+    "enforcement": "warn",
+    "invite_policy": "members",
+    "lead": "akhilkumarbaja"
+  },
+  "version": 1
+}
