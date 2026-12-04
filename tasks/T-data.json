@@ -1,0 +1,9 @@
+{
+  "claim": null,
+  "created_by": "akhilkumarbaja",
+  "deps": [],
+  "handoff": null,
+  "id": "T-data",
+  "status": "open",
+  "title": "MNIST data loading + preprocessing (src/data.py)"
+}
