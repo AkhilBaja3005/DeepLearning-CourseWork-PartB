@@ -1,9 +1,13 @@
 {
-  "claim": null,
+  "claim": {
+    "expires": "2026-12-04T20:43:37.961Z",
+    "owner": "me-agy",
+    "ts": "2026-12-04T16:43:37.961Z"
+  },
   "created_by": "akhilkumarbaja",
   "deps": [],
   "handoff": null,
   "id": "T-metrics",
-  "status": "open",
+  "status": "claimed",
   "title": "[me-agy] Evaluation metrics: accuracy + confusion matrix (src/metrics.py)"
 }
