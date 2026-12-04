@@ -1,9 +1,13 @@
 {
-  "claim": null,
+  "claim": {
+    "expires": "2026-12-04T20:24:27.736Z",
+    "owner": "akhilkumarbaja",
+    "ts": "2026-12-04T16:24:27.736Z"
+  },
   "created_by": "akhilkumarbaja",
   "deps": [],
   "handoff": null,
   "id": "T-model",
-  "status": "open",
+  "status": "claimed",
   "title": "CNN model definition (src/model.py)"
 }
