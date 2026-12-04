@@ -1,10 +1,11 @@
 {
-  "accepted_by": null,
+  "accepted_at": "2026-12-04T16:06:49.475Z",
+  "accepted_by": "me-agy",
   "created": "2026-12-04T16:05:22.800Z",
   "email": "me+agy@gmail.com",
   "expires": "2026-12-11T16:05:22.800Z",
   "id": "inv-2d6e9252",
   "inviter": "akhilkumarbaja",
   "role": "member",
-  "status": "pending"
+  "status": "accepted"
 }
