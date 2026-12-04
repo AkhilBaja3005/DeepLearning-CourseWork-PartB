@@ -1,0 +1,13 @@
+{
+  "avoid_paths": [],
+  "created": "2026-12-04T16:24:31.048Z",
+  "expires": "2026-12-04T20:24:31.048Z",
+  "id": "int-0544f50d",
+  "owner": "akhilkumarbaja",
+  "status": "active",
+  "task": "T-model",
+  "touch_interfaces": [],
+  "touch_paths": [
+    "src/model.py"
+  ]
+}
