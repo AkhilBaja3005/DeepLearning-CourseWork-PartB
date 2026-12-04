@@ -1,0 +1,12 @@
+{
+  "claim": null,
+  "created_by": "akhilkumarbaja",
+  "deps": [
+    "T-data",
+    "T-model"
+  ],
+  "handoff": null,
+  "id": "T-train",
+  "status": "open",
+  "title": "Train + evaluate script (src/train.py)"
+}
