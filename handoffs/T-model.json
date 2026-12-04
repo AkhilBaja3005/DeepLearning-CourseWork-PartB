@@ -1,0 +1,15 @@
+{
+  "author": "akhilkumarbaja",
+  "contracts": [
+    "build_model(num_classes=10) -> MnistCNN; forward: (N,1,28,28) float -> logits (N,10)"
+  ],
+  "followups": [
+    "T-train: use CrossEntropyLoss on logits"
+  ],
+  "gotchas": [
+    "PyTorch assumed; untested, torch not installed locally"
+  ],
+  "summary": "MnistCNN in src/model.py on branch claude/T-model @ fc9ad93 (not merged to main)",
+  "task": "T-model",
+  "ts": "2026-12-04T16:41:22.688Z"
+}
