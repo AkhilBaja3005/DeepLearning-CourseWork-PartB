@@ -1,0 +1,9 @@
+{
+  "claim": null,
+  "created_by": "akhilkumarbaja",
+  "deps": [],
+  "handoff": null,
+  "id": "T-metrics",
+  "status": "open",
+  "title": "[me-agy] Evaluation metrics: accuracy + confusion matrix (src/metrics.py)"
+}
